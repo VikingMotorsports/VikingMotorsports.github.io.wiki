@@ -5,7 +5,8 @@ Time: ~5 seconds, so very slow in comparison with other cars. Track length as in
 Some findings:
 
 ### Acceleration
-The measured acceleration was at -14m/s^2 peak, but the sensors are noisy and the update rate slow. So take this picture just as a reference.![accel nate](https://github.com/VikingMotorsports/VikingMotorsports.github.io/tree/master/pictures/accel_nate.png)
+The measured acceleration was at -14m/s^2 peak, but the sensors are noisy and the update rate slow. So take this picture just as a reference.![accel nate](https://github.com/VikingMotorsports/VikingMotorsports.github.io/blob/master/pictures/accel_nate.png)
+
 
 ***
 
