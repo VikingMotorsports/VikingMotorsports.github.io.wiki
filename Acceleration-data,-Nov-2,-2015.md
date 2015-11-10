@@ -1,6 +1,6 @@
 ## Josiah's acceleration run, November 2nd, 2015
 
-Time: ~5 seconds, so very slow in comparison with other cars. Track length as in the competition. Dry conditions, no wheel slip.
+Time: ~5 seconds, so very slow in comparison with other cars. Track length as in the competition. Dry conditions, no wheel slip. 44 teeth sprocket.
 
 Some findings:
 
